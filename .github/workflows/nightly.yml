@@ -268,14 +268,11 @@ jobs:
         working-directory: dozenos-build
         run: |
           set -euo pipefail
-          # vpp is NOT a separate matrix leg: the linux-kernel leg already
-          # builds it (accel-ppp-ng needs the vpp libraries, so
-          # build-accel-ppp-ng.sh builds vpp and copies its .debs into the
-          # linux-kernel recipe dir, which that leg's artifact upload ships).
-          # A separate vpp leg built vpp a second time from a different
-          # commit of the moving stable/2510 branch; the near-duplicate .deb
-          # set then failed make-ephemeral-apt-repo.sh's stanza==.deb-count
-          # guard and sank the whole ISO build.
+          # vpp is NOT a separate matrix leg: the linux-kernel leg builds it
+          # first for accel-ppp-ng and ships its .debs
+          # (dozenos-rebrand/release/build-linux-kernel-with-vpp.sh). A
+          # second vpp set would fail make-ephemeral-apt-repo.sh's
+          # stanza==.deb-count guard and sink the whole ISO build.
           others=$(find scripts/package-build -mindepth 1 -maxdepth 1 -type d \
             ! -name linux-kernel ! -name shim-signed ! -name vpp \
             ! -name unionfs-fuse -printf '%f\n' | sort)
@@ -372,16 +369,18 @@ jobs:
         if: steps.probe.outputs.hit != 'true'
         run: |
           set -euo pipefail
+          mounts=(-v "${{ github.workspace }}/dozenos-build:/dozenos")
           if [ "${{ matrix.pkg }}" = "linux-kernel" ]; then
-            # One build.py invocation, no --packages filter: kernel plus
-            # every OOT module block.
-            build_cmd="cd scripts/package-build/linux-kernel && python3 build.py"
+            # vpp, then one build.py invocation with no --packages filter:
+            # kernel plus every OOT module block.
+            mounts+=(-v "${{ github.workspace }}/dozenos-rebrand:/dozenos-rebrand:ro")
+            build_cmd="/dozenos-rebrand/release/build-linux-kernel-with-vpp.sh"
           else
             build_cmd="cd scripts/package-build/${{ matrix.pkg }} && python3 ../build.py"
           fi
           docker run --rm \
             -e PYTHONUNBUFFERED=1 \
-            -v "${{ github.workspace }}/dozenos-build:/dozenos" \
+            "${mounts[@]}" \
             -w /dozenos \
             ghcr.io/dozenos/dozenos-build:rolling \
             bash -c "$build_cmd" 2>&1 | tee "$RUNNER_TEMP/build.log"
