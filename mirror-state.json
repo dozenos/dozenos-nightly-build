@@ -4,7 +4,7 @@
   "dozenos-cloud-init": "1f5708b0bb3a9317840eae34ae83bcaa8e424d48",
   "dozenos-http-api-tools": "b5f03a1b2580ddf7e8e28aa86b9e92c5c27082d2",
   "dozenos-rebrand": "685093b3c47d1c203aada1b2b7cadb5d91b39f9e",
-  "dozenos-vpp-patches": "e511d1080a56ffb5255fea9dca5bdda1862130b1",
+  "dozenos-vpp-patches": "b5b01b55d937f4b48ed99835f988b4a972e63856",
   "dozenos1x-config": "8229ea67edb784262176c6dded0c3455098a3211",
   "hvinfo": "6973872a0e34922ee8762a0b23302b9a936b3360",
   "ipaddrcheck": "d32c89134cb6dc6319c29fba6e77a7f5f314c5d9",
@@ -19,6 +19,6 @@
   "shim-signed": "0abbd71c0d6cf490e5ba2a1742324839bbbe1e3a",
   "vyatta-bash": "8d6365f9f90b0499dc96112ed925fbdffc313510",
   "vyatta-biosdevname": "1ca49f98d55ec25e1aef50e089b1df643422005b",
-  "vyatta-cfg": "f7916ad71350a2334fa449db49010ce228f0589c",
-  "vyconf": "4a3b6f8aedc163ead8618402c2161e57a925bd8c"
+  "vyatta-cfg": "d5488312dfccbedf2b238df10b691ee41f7d2381",
+  "vyconf": "c74f352f4492b77c4d3294187e3c279f1f4eb172"
 }
