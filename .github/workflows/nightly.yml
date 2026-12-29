@@ -704,7 +704,8 @@ jobs:
   # VPP included). The smoketest tooling is present because nightly ISOs
   # are development build-type, which ships dozenos-1x-smoketest.
   # Every leg but test-ci-qcow2 runs the generic ISO; test-ci-qcow2 needs a
-  # cloud-init disk image, so it takes the proxmox flavor's qcow2.
+  # cloud-init disk image, so it takes the proxmox flavor's qcow2, and it
+  # is the one advisory (non-gating) leg -- see its comment below.
   # test-secure-boot enrolls the image's MOK in OVMF, so it only passes on
   # an ISO built with the MOK signing secrets present, and it needs the same
   # key+cert injected into dozenos-build to take that MOK-enroll path.
@@ -733,8 +734,7 @@ jobs:
             timeout: 90
             artifact: image-fresh-install-generic
           - target: test-vpp-reboot
-            timeout: 105
-            step_timeout: 90
+            timeout: 180
             artifact: image-fresh-install-generic
           - target: testcvpp
             timeout: 90
@@ -771,7 +771,7 @@ jobs:
       # here, as one enumeration, so adding a leg above can never quietly
       # opt it out of the gate; a leg becomes advisory only by being named
       # on this line, with the reason recorded next to it in the matrix.
-      ADVISORY_TARGETS: '["test-ci-qcow2", "test-vpp-reboot"]'
+      ADVISORY_TARGETS: '["test-ci-qcow2"]'
     steps:
       - name: Mint GitHub App token (dozenos-build + dozenos-rebrand checkouts)
         id: app_token
@@ -844,8 +844,6 @@ jobs:
       # not substrings.
       - name: DozenOS ${{ matrix.target }}
         continue-on-error: ${{ contains(fromJSON(env.ADVISORY_TARGETS), matrix.target) }}
-        # continue-on-error does not cover the job timeout.
-        timeout-minutes: ${{ matrix.step_timeout || matrix.timeout }}
         env:
           IS_ADVISORY: ${{ contains(fromJSON(env.ADVISORY_TARGETS), matrix.target) }}
         run: |
@@ -857,7 +855,7 @@ jobs:
               ghcr.io/dozenos/dozenos-build:rolling \
               bash -c 'sudo make ${{ matrix.target }}'
           }
-          # An advisory leg does not gate publish, so it gets no retry.
+          # An advisory leg fails deterministically, so retrying wastes CI time.
           if [ "$IS_ADVISORY" = "true" ]; then
             run_target
             exit $?
