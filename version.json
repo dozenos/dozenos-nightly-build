@@ -1,136 +1,136 @@
 {
-  "version": "2026.12.30-1048-rolling",
+  "version": "2026.12.31-1057-rolling",
   "iso": {
-    "name": "dozenos-2026.12.30-1048-rolling-generic-amd64.iso",
-    "sha256": "626d18d16e0e4f1bd0f724fbd25fa482e085e235c79b5cdc8deb2af91f064064",
-    "url": "https://github.com/dozenos/dozenos-nightly-build/releases/download/2026.12.30-1048-rolling/dozenos-2026.12.30-1048-rolling-generic-amd64.iso"
+    "name": "dozenos-2026.12.31-1057-rolling-generic-amd64.iso",
+    "sha256": "e68706ecc294f242b3b4e616456409cd5135b62322e4d33ff4c4e1d622d8a854",
+    "url": "https://github.com/dozenos/dozenos-nightly-build/releases/download/2026.12.31-1057-rolling/dozenos-2026.12.31-1057-rolling-generic-amd64.iso"
   },
   "minisig": {
-    "name": "dozenos-2026.12.30-1048-rolling-generic-amd64.iso.minisig",
-    "url": "https://github.com/dozenos/dozenos-nightly-build/releases/download/2026.12.30-1048-rolling/dozenos-2026.12.30-1048-rolling-generic-amd64.iso.minisig"
+    "name": "dozenos-2026.12.31-1057-rolling-generic-amd64.iso.minisig",
+    "url": "https://github.com/dozenos/dozenos-nightly-build/releases/download/2026.12.31-1057-rolling/dozenos-2026.12.31-1057-rolling-generic-amd64.iso.minisig"
   },
   "artifacts": [
     {
       "flavor": "aws",
       "install_type": "fresh-install",
       "format": "vmdk",
-      "name": "dozenos-2026.12.30-1048-rolling-aws-amd64.vmdk",
-      "sha256": "23eac2e4c00031ef63ba1c45d1540aa6a5a7457f07d50e70039d7fe9c93a48d7",
-      "url": "https://github.com/dozenos/dozenos-nightly-build/releases/download/2026.12.30-1048-rolling/dozenos-2026.12.30-1048-rolling-aws-amd64.vmdk",
+      "name": "dozenos-2026.12.31-1057-rolling-aws-amd64.vmdk",
+      "sha256": "56b30c219d3ce5042bc05e800411bb63e3a2906d893952337853f4e89f2ddce3",
+      "url": "https://github.com/dozenos/dozenos-nightly-build/releases/download/2026.12.31-1057-rolling/dozenos-2026.12.31-1057-rolling-aws-amd64.vmdk",
       "minisig": {
-        "name": "dozenos-2026.12.30-1048-rolling-aws-amd64.vmdk.minisig",
-        "url": "https://github.com/dozenos/dozenos-nightly-build/releases/download/2026.12.30-1048-rolling/dozenos-2026.12.30-1048-rolling-aws-amd64.vmdk.minisig"
+        "name": "dozenos-2026.12.31-1057-rolling-aws-amd64.vmdk.minisig",
+        "url": "https://github.com/dozenos/dozenos-nightly-build/releases/download/2026.12.31-1057-rolling/dozenos-2026.12.31-1057-rolling-aws-amd64.vmdk.minisig"
       }
     },
     {
       "flavor": "generic",
       "install_type": "fresh-install",
       "format": "iso",
-      "name": "dozenos-2026.12.30-1048-rolling-generic-amd64.iso",
-      "sha256": "626d18d16e0e4f1bd0f724fbd25fa482e085e235c79b5cdc8deb2af91f064064",
-      "url": "https://github.com/dozenos/dozenos-nightly-build/releases/download/2026.12.30-1048-rolling/dozenos-2026.12.30-1048-rolling-generic-amd64.iso",
+      "name": "dozenos-2026.12.31-1057-rolling-generic-amd64.iso",
+      "sha256": "e68706ecc294f242b3b4e616456409cd5135b62322e4d33ff4c4e1d622d8a854",
+      "url": "https://github.com/dozenos/dozenos-nightly-build/releases/download/2026.12.31-1057-rolling/dozenos-2026.12.31-1057-rolling-generic-amd64.iso",
       "minisig": {
-        "name": "dozenos-2026.12.30-1048-rolling-generic-amd64.iso.minisig",
-        "url": "https://github.com/dozenos/dozenos-nightly-build/releases/download/2026.12.30-1048-rolling/dozenos-2026.12.30-1048-rolling-generic-amd64.iso.minisig"
+        "name": "dozenos-2026.12.31-1057-rolling-generic-amd64.iso.minisig",
+        "url": "https://github.com/dozenos/dozenos-nightly-build/releases/download/2026.12.31-1057-rolling/dozenos-2026.12.31-1057-rolling-generic-amd64.iso.minisig"
       }
     },
     {
       "flavor": "kvm",
       "install_type": "fresh-install",
       "format": "iso",
-      "name": "dozenos-2026.12.30-1048-rolling-kvm-amd64.iso",
-      "sha256": "9db3acf67c7b79fd324a7ff253bcfaf2e394efb2bae40b4ec4128c81d85bfd8d",
-      "url": "https://github.com/dozenos/dozenos-nightly-build/releases/download/2026.12.30-1048-rolling/dozenos-2026.12.30-1048-rolling-kvm-amd64.iso",
+      "name": "dozenos-2026.12.31-1057-rolling-kvm-amd64.iso",
+      "sha256": "b28cdb49ea7f116a13576f32c3274234d316aab469a4a3402bf1d307582b2381",
+      "url": "https://github.com/dozenos/dozenos-nightly-build/releases/download/2026.12.31-1057-rolling/dozenos-2026.12.31-1057-rolling-kvm-amd64.iso",
       "minisig": {
-        "name": "dozenos-2026.12.30-1048-rolling-kvm-amd64.iso.minisig",
-        "url": "https://github.com/dozenos/dozenos-nightly-build/releases/download/2026.12.30-1048-rolling/dozenos-2026.12.30-1048-rolling-kvm-amd64.iso.minisig"
+        "name": "dozenos-2026.12.31-1057-rolling-kvm-amd64.iso.minisig",
+        "url": "https://github.com/dozenos/dozenos-nightly-build/releases/download/2026.12.31-1057-rolling/dozenos-2026.12.31-1057-rolling-kvm-amd64.iso.minisig"
       }
     },
     {
       "flavor": "kvm",
       "install_type": "fresh-install",
       "format": "qcow2",
-      "name": "dozenos-2026.12.30-1048-rolling-kvm-amd64.qcow2",
-      "sha256": "224440af802da488ca677a129306484f7bc4a17a5a700610677823d29292a253",
-      "url": "https://github.com/dozenos/dozenos-nightly-build/releases/download/2026.12.30-1048-rolling/dozenos-2026.12.30-1048-rolling-kvm-amd64.qcow2",
+      "name": "dozenos-2026.12.31-1057-rolling-kvm-amd64.qcow2",
+      "sha256": "56f07e579bc0f4f955be0315e3bfff8760b8480d13529cd624e907f41203a01b",
+      "url": "https://github.com/dozenos/dozenos-nightly-build/releases/download/2026.12.31-1057-rolling/dozenos-2026.12.31-1057-rolling-kvm-amd64.qcow2",
       "minisig": {
-        "name": "dozenos-2026.12.30-1048-rolling-kvm-amd64.qcow2.minisig",
-        "url": "https://github.com/dozenos/dozenos-nightly-build/releases/download/2026.12.30-1048-rolling/dozenos-2026.12.30-1048-rolling-kvm-amd64.qcow2.minisig"
+        "name": "dozenos-2026.12.31-1057-rolling-kvm-amd64.qcow2.minisig",
+        "url": "https://github.com/dozenos/dozenos-nightly-build/releases/download/2026.12.31-1057-rolling/dozenos-2026.12.31-1057-rolling-kvm-amd64.qcow2.minisig"
       }
     },
     {
       "flavor": "proxmox",
       "install_type": "fresh-install",
       "format": "qcow2",
-      "name": "dozenos-2026.12.30-1048-rolling-proxmox-amd64.qcow2",
-      "sha256": "aa456f990f1db739b57b9722f87a925263078ac57ff40540e87c5d43aa5a182a",
-      "url": "https://github.com/dozenos/dozenos-nightly-build/releases/download/2026.12.30-1048-rolling/dozenos-2026.12.30-1048-rolling-proxmox-amd64.qcow2",
+      "name": "dozenos-2026.12.31-1057-rolling-proxmox-amd64.qcow2",
+      "sha256": "ffd1e19c36a1df616bb2b8e458ae7449614aff68debe50714db4828373557cc1",
+      "url": "https://github.com/dozenos/dozenos-nightly-build/releases/download/2026.12.31-1057-rolling/dozenos-2026.12.31-1057-rolling-proxmox-amd64.qcow2",
       "minisig": {
-        "name": "dozenos-2026.12.30-1048-rolling-proxmox-amd64.qcow2.minisig",
-        "url": "https://github.com/dozenos/dozenos-nightly-build/releases/download/2026.12.30-1048-rolling/dozenos-2026.12.30-1048-rolling-proxmox-amd64.qcow2.minisig"
+        "name": "dozenos-2026.12.31-1057-rolling-proxmox-amd64.qcow2.minisig",
+        "url": "https://github.com/dozenos/dozenos-nightly-build/releases/download/2026.12.31-1057-rolling/dozenos-2026.12.31-1057-rolling-proxmox-amd64.qcow2.minisig"
       }
     },
     {
       "flavor": "vultr",
       "install_type": "fresh-install",
       "format": "iso",
-      "name": "dozenos-2026.12.30-1048-rolling-vultr-fresh-install-amd64.iso",
-      "sha256": "a329c2c8c25ab40fdf96d1824017930987899c6e62971d1ee7d8e83f20714ec7",
-      "url": "https://github.com/dozenos/dozenos-nightly-build/releases/download/2026.12.30-1048-rolling/dozenos-2026.12.30-1048-rolling-vultr-fresh-install-amd64.iso",
+      "name": "dozenos-2026.12.31-1057-rolling-vultr-fresh-install-amd64.iso",
+      "sha256": "db9ec88f55e3ece0b87f1d682e93b71ccd6b933e70283d2c63c92920e71826e8",
+      "url": "https://github.com/dozenos/dozenos-nightly-build/releases/download/2026.12.31-1057-rolling/dozenos-2026.12.31-1057-rolling-vultr-fresh-install-amd64.iso",
       "minisig": {
-        "name": "dozenos-2026.12.30-1048-rolling-vultr-fresh-install-amd64.iso.minisig",
-        "url": "https://github.com/dozenos/dozenos-nightly-build/releases/download/2026.12.30-1048-rolling/dozenos-2026.12.30-1048-rolling-vultr-fresh-install-amd64.iso.minisig"
+        "name": "dozenos-2026.12.31-1057-rolling-vultr-fresh-install-amd64.iso.minisig",
+        "url": "https://github.com/dozenos/dozenos-nightly-build/releases/download/2026.12.31-1057-rolling/dozenos-2026.12.31-1057-rolling-vultr-fresh-install-amd64.iso.minisig"
       }
     },
     {
       "flavor": "vultr",
       "install_type": "fresh-install",
       "format": "qcow2",
-      "name": "dozenos-2026.12.30-1048-rolling-vultr-amd64.qcow2",
-      "sha256": "b005fbdde81b3139f84225c536f9a4d4741f356dba8e2c970b177dc0dd74a518",
-      "url": "https://github.com/dozenos/dozenos-nightly-build/releases/download/2026.12.30-1048-rolling/dozenos-2026.12.30-1048-rolling-vultr-amd64.qcow2",
+      "name": "dozenos-2026.12.31-1057-rolling-vultr-amd64.qcow2",
+      "sha256": "b0a0a4c85075d4d38c04250f804b1c2d8a099b83d516ef488862651768db69ea",
+      "url": "https://github.com/dozenos/dozenos-nightly-build/releases/download/2026.12.31-1057-rolling/dozenos-2026.12.31-1057-rolling-vultr-amd64.qcow2",
       "minisig": {
-        "name": "dozenos-2026.12.30-1048-rolling-vultr-amd64.qcow2.minisig",
-        "url": "https://github.com/dozenos/dozenos-nightly-build/releases/download/2026.12.30-1048-rolling/dozenos-2026.12.30-1048-rolling-vultr-amd64.qcow2.minisig"
+        "name": "dozenos-2026.12.31-1057-rolling-vultr-amd64.qcow2.minisig",
+        "url": "https://github.com/dozenos/dozenos-nightly-build/releases/download/2026.12.31-1057-rolling/dozenos-2026.12.31-1057-rolling-vultr-amd64.qcow2.minisig"
       }
     },
     {
       "flavor": "aws",
       "install_type": "upgrade",
       "format": "iso",
-      "name": "dozenos-2026.12.30-1048-rolling-aws-amd64.iso",
-      "sha256": "6870afd57ce7c6e6e34320fea495dbd4a5c3cbcd390cd5bb91fa4b23d470bcf9",
-      "url": "https://github.com/dozenos/dozenos-nightly-build/releases/download/2026.12.30-1048-rolling/dozenos-2026.12.30-1048-rolling-aws-amd64.iso",
+      "name": "dozenos-2026.12.31-1057-rolling-aws-amd64.iso",
+      "sha256": "58f1df347cf8ee6d3e532492d1483c22dcc5e1a3adb1c1db82a41dc6dda2147d",
+      "url": "https://github.com/dozenos/dozenos-nightly-build/releases/download/2026.12.31-1057-rolling/dozenos-2026.12.31-1057-rolling-aws-amd64.iso",
       "minisig": {
-        "name": "dozenos-2026.12.30-1048-rolling-aws-amd64.iso.minisig",
-        "url": "https://github.com/dozenos/dozenos-nightly-build/releases/download/2026.12.30-1048-rolling/dozenos-2026.12.30-1048-rolling-aws-amd64.iso.minisig"
+        "name": "dozenos-2026.12.31-1057-rolling-aws-amd64.iso.minisig",
+        "url": "https://github.com/dozenos/dozenos-nightly-build/releases/download/2026.12.31-1057-rolling/dozenos-2026.12.31-1057-rolling-aws-amd64.iso.minisig"
       }
     },
     {
       "flavor": "proxmox",
       "install_type": "upgrade",
       "format": "iso",
-      "name": "dozenos-2026.12.30-1048-rolling-proxmox-amd64.iso",
-      "sha256": "9d9df5125e52c0dd71f33f3f6348020faf372c7683f2369fad03bfb9cc76cc5c",
-      "url": "https://github.com/dozenos/dozenos-nightly-build/releases/download/2026.12.30-1048-rolling/dozenos-2026.12.30-1048-rolling-proxmox-amd64.iso",
+      "name": "dozenos-2026.12.31-1057-rolling-proxmox-amd64.iso",
+      "sha256": "f243060f23a979b5325218a6a277584cee685b88025cb66c216c5501877b4766",
+      "url": "https://github.com/dozenos/dozenos-nightly-build/releases/download/2026.12.31-1057-rolling/dozenos-2026.12.31-1057-rolling-proxmox-amd64.iso",
       "minisig": {
-        "name": "dozenos-2026.12.30-1048-rolling-proxmox-amd64.iso.minisig",
-        "url": "https://github.com/dozenos/dozenos-nightly-build/releases/download/2026.12.30-1048-rolling/dozenos-2026.12.30-1048-rolling-proxmox-amd64.iso.minisig"
+        "name": "dozenos-2026.12.31-1057-rolling-proxmox-amd64.iso.minisig",
+        "url": "https://github.com/dozenos/dozenos-nightly-build/releases/download/2026.12.31-1057-rolling/dozenos-2026.12.31-1057-rolling-proxmox-amd64.iso.minisig"
       }
     },
     {
       "flavor": "vultr",
       "install_type": "upgrade",
       "format": "iso",
-      "name": "dozenos-2026.12.30-1048-rolling-vultr-amd64.iso",
-      "sha256": "dee71c8fad1b6becfe6a9cba1391cd2fe8957a99d314983c1927c018f032a73a",
-      "url": "https://github.com/dozenos/dozenos-nightly-build/releases/download/2026.12.30-1048-rolling/dozenos-2026.12.30-1048-rolling-vultr-amd64.iso",
+      "name": "dozenos-2026.12.31-1057-rolling-vultr-amd64.iso",
+      "sha256": "60c8fdc6237a2b3fffdc7072ec74f350192fec4d393bdc5769d240cf4d4a6c3e",
+      "url": "https://github.com/dozenos/dozenos-nightly-build/releases/download/2026.12.31-1057-rolling/dozenos-2026.12.31-1057-rolling-vultr-amd64.iso",
       "minisig": {
-        "name": "dozenos-2026.12.30-1048-rolling-vultr-amd64.iso.minisig",
-        "url": "https://github.com/dozenos/dozenos-nightly-build/releases/download/2026.12.30-1048-rolling/dozenos-2026.12.30-1048-rolling-vultr-amd64.iso.minisig"
+        "name": "dozenos-2026.12.31-1057-rolling-vultr-amd64.iso.minisig",
+        "url": "https://github.com/dozenos/dozenos-nightly-build/releases/download/2026.12.31-1057-rolling/dozenos-2026.12.31-1057-rolling-vultr-amd64.iso.minisig"
       }
     }
   ],
   "minisign_pubkey_file": "minisign.pub",
-  "published_at": "2026-12-30T12:15:30Z"
+  "published_at": "2026-12-31T12:16:41Z"
 }
