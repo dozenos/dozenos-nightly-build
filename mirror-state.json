@@ -1,9 +1,9 @@
 {
-  "dozenos-1x": "2dd1acd5b64a66b7459d02313291256651e5d14e",
+  "dozenos-1x": "52bc0005ac0c794f33d19996bc44bff49a834005",
   "dozenos-build": "60e9085a9e5f16d6db55e492be5117bae08fe3a7",
   "dozenos-cloud-init": "b105daf5cf1d3e91251178d8c05abd45d05ca0b4",
   "dozenos-http-api-tools": "b5f03a1b2580ddf7e8e28aa86b9e92c5c27082d2",
-  "dozenos-rebrand": "01dbeca41484d318081ec584d909b3522d1e8bfc",
+  "dozenos-rebrand": "0d4fafcdcf9750ff08bfde1b96bd3a731597468b",
   "dozenos-vpp-patches": "08c15859f7524807f74c3d70aebc8129dda3855c",
   "dozenos1x-config": "8229ea67edb784262176c6dded0c3455098a3211",
   "hvinfo": "6973872a0e34922ee8762a0b23302b9a936b3360",
